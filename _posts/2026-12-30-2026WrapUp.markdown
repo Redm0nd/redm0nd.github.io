@@ -1,0 +1,10 @@
+# 2026 Summary
+
+I wrote some Cloud based predictions for 2026 at the end of last year. 
+
+I'm happy with how they came out, but I think the main thing I didn't manage to call out was the increase in bad or evil? use of AI. This culminated in a sharp rise in the number of CVEs and also data breaches this year. Not to mention with Hashicorp/IBM we saw Terraform Cloud go dark for ~4 days with almost no comms. Leaving customers locked out of their TF state. 
+
+Thankfully, this is a perfect task for LLMs and Agents to carry out in reconstruction state from current config and essentially migrating away from Terraform Cloud. I think IBM will reap what they sowed here. 
+
+Not specifically relating to Cloud Computing I think 2026 will be known as the last year in which low cost commercial airline wifi wasn't a thing. With the increase in LEO satellite and more airlines rolling out starlink the airplane is no longer the last sacred no phone space. We'll now get to experience the same ignorant people scrolling reels on high volume we see on public transport at thirty thousand feet in the air...
+
