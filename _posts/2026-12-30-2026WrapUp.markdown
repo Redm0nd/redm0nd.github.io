@@ -1,3 +1,11 @@
+---
+layout: post
+title: "2026 Summary"
+date: 2026-12-30 08:00:30 +0800
+tags: aws cloud ai wifi
+published: true
+---
+
 # 2026 Summary
 
 I wrote some Cloud based predictions for 2026 at the end of last year. 
